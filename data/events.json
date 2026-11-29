@@ -1,6 +1,6 @@
 {
   "source": "engage",
-  "generatedAt": "2026-11-28",
+  "generatedAt": "2026-11-29",
   "authenticated": false,
   "meetings": [
     {
@@ -208,19 +208,6 @@
       "spansDays": true,
       "category": "Performance/Speaker",
       "url": "https://engage.northeastern.edu/rsvp_boot?id=392185"
-    },
-    {
-      "id": "390425",
-      "name": "New Member Education",
-      "club": "Beta Theta Pi",
-      "location": "Private location",
-      "roomId": null,
-      "date": "2026-11-29",
-      "start": 540,
-      "end": 720,
-      "spansDays": false,
-      "category": "Academic",
-      "url": "https://engage.northeastern.edu/rsvp_boot?id=390425"
     },
     {
       "id": "389109",
@@ -8037,8 +8024,8 @@
     }
   ],
   "stats": {
-    "events": 605,
-    "redacted": 566,
+    "events": 604,
+    "redacted": 565,
     "noLocation": 1,
     "unmatchedVenue": 23,
     "unparsedDates": 0,
