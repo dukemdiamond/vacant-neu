@@ -1,8 +1,19 @@
 {
   "source": "engage",
-  "generatedAt": "2026-11-29",
+  "generatedAt": "2026-11-30",
   "authenticated": false,
   "meetings": [
+    {
+      "roomId": "BK-310",
+      "kind": "event",
+      "label": "AMA Speakers Session",
+      "detail": "AWS Builders at Northeastern",
+      "days": 16,
+      "start": 1080,
+      "end": 1170,
+      "startDate": "2026-12-04",
+      "endDate": "2026-12-04"
+    },
     {
       "roomId": "DG-070",
       "kind": "event",
@@ -57,6 +68,17 @@
       "end": 1140,
       "startDate": "2026-12-10",
       "endDate": "2026-12-10"
+    },
+    {
+      "roomId": "KA-102",
+      "kind": "event",
+      "label": "Chi Omega Makeup Initiation Room",
+      "detail": "Chi Omega",
+      "days": 4,
+      "start": 1080,
+      "end": 1200,
+      "startDate": "2026-12-02",
+      "endDate": "2026-12-02"
     },
     {
       "roomId": "RI-238",
@@ -184,19 +206,6 @@
       "url": "https://engage.northeastern.edu/rsvp_boot?id=393478"
     },
     {
-      "id": "392808",
-      "name": "Thanksgiving Weekend",
-      "club": "Northeastern University Huskiers and Outing Club",
-      "location": "Private location",
-      "roomId": null,
-      "date": "2026-11-27",
-      "start": 1110,
-      "end": 1080,
-      "spansDays": true,
-      "category": "Social",
-      "url": "https://engage.northeastern.edu/rsvp_boot?id=392808"
-    },
-    {
       "id": "392185",
       "name": "Fall Revue Tech Rehearsal",
       "club": "NU Stage Musical Theater Company",
@@ -208,84 +217,6 @@
       "spansDays": true,
       "category": "Performance/Speaker",
       "url": "https://engage.northeastern.edu/rsvp_boot?id=392185"
-    },
-    {
-      "id": "389109",
-      "name": "NU Stage Fall Rehearsals",
-      "club": "NU Stage Musical Theater Company",
-      "location": "Private location",
-      "roomId": null,
-      "date": "2026-11-29",
-      "start": 720,
-      "end": 960,
-      "spansDays": false,
-      "category": "General Event",
-      "url": "https://engage.northeastern.edu/rsvp_boot?id=389109"
-    },
-    {
-      "id": "389117",
-      "name": "NU Stage Fall Rehearsals",
-      "club": "NU Stage Musical Theater Company",
-      "location": "Private location",
-      "roomId": null,
-      "date": "2026-11-29",
-      "start": 720,
-      "end": 960,
-      "spansDays": false,
-      "category": "General Event",
-      "url": "https://engage.northeastern.edu/rsvp_boot?id=389117"
-    },
-    {
-      "id": "390934",
-      "name": "Rover Software Weekly Meetings",
-      "club": "Students for the Exploration and Development of Space of Northeastern University",
-      "location": "Private location",
-      "roomId": null,
-      "date": "2026-11-29",
-      "start": 780,
-      "end": 840,
-      "spansDays": false,
-      "category": "Meeting",
-      "url": "https://engage.northeastern.edu/rsvp_boot?id=390934"
-    },
-    {
-      "id": "385492",
-      "name": "Servants Team",
-      "club": "Agape Christian Fellowship",
-      "location": "Private location",
-      "roomId": null,
-      "date": "2026-11-29",
-      "start": 1140,
-      "end": 1260,
-      "spansDays": false,
-      "category": "Leadership",
-      "url": "https://engage.northeastern.edu/rsvp_boot?id=385492"
-    },
-    {
-      "id": "392598",
-      "name": "ASNUO Publicity and Documentation Office Hours",
-      "club": "Associated Students of Northeastern University Oakland",
-      "location": "Private location",
-      "roomId": null,
-      "date": "2026-11-30",
-      "start": 540,
-      "end": 600,
-      "spansDays": false,
-      "category": "Office Hours",
-      "url": "https://engage.northeastern.edu/rsvp_boot?id=392598"
-    },
-    {
-      "id": "391567",
-      "name": "Spectrum Hot Chocolate Stand",
-      "club": "Spectrum Literary Arts Magazine",
-      "location": "Private location",
-      "roomId": null,
-      "date": "2026-11-30",
-      "start": 720,
-      "end": 780,
-      "spansDays": false,
-      "category": "Social",
-      "url": "https://engage.northeastern.edu/rsvp_boot?id=391567"
     },
     {
       "id": "383403",
@@ -1055,6 +986,19 @@
       "url": "https://engage.northeastern.edu/rsvp_boot?id=388939"
     },
     {
+      "id": "393775",
+      "name": "Chi Omega Makeup Initiation Room",
+      "club": "Chi Omega",
+      "location": "KA 102",
+      "roomId": "KA-102",
+      "date": "2026-12-02",
+      "start": 1080,
+      "end": 1200,
+      "spansDays": false,
+      "category": "Social",
+      "url": "https://engage.northeastern.edu/rsvp_boot?id=393775"
+    },
+    {
       "id": "393539",
       "name": "Cultural Slideshow Night",
       "club": "Alpha Phi Omega",
@@ -1114,7 +1058,7 @@
       "roomId": null,
       "date": "2026-12-02",
       "start": 1080,
-      "end": 1230,
+      "end": 1170,
       "spansDays": false,
       "category": "Social",
       "url": "https://engage.northeastern.edu/rsvp_boot?id=393585"
@@ -1235,6 +1179,19 @@
       "spansDays": false,
       "category": "Social",
       "url": "https://engage.northeastern.edu/rsvp_boot?id=393472"
+    },
+    {
+      "id": "382491",
+      "name": "Women in Sports Business Panel",
+      "club": "Sports Business & Innovation Network",
+      "location": "Private location",
+      "roomId": null,
+      "date": "2026-12-02",
+      "start": 1110,
+      "end": 1200,
+      "spansDays": false,
+      "category": "Performance/Speaker",
+      "url": "https://engage.northeastern.edu/rsvp_boot?id=382491"
     },
     {
       "id": "393443",
@@ -2225,6 +2182,19 @@
       "url": "https://engage.northeastern.edu/rsvp_boot?id=390699"
     },
     {
+      "id": "382535",
+      "name": "AMA Speakers Session",
+      "club": "AWS Builders at Northeastern",
+      "location": "310 Behrakis Health Sciences Center, BK 310",
+      "roomId": "BK-310",
+      "date": "2026-12-04",
+      "start": 1080,
+      "end": 1170,
+      "spansDays": false,
+      "category": "Social",
+      "url": "https://engage.northeastern.edu/rsvp_boot?id=382535"
+    },
+    {
       "id": "393502",
       "name": "FSR Deliverable Submission Celebration",
       "club": "Satellite Laboratory",
@@ -2470,6 +2440,19 @@
       "spansDays": false,
       "category": "Dinner/Gala",
       "url": "https://engage.northeastern.edu/rsvp_boot?id=390379"
+    },
+    {
+      "id": "388960",
+      "name": "NUCS Fall Concert (Saturday)",
+      "club": "Choral Society of Northeastern University",
+      "location": "Private location",
+      "roomId": null,
+      "date": "2026-12-05",
+      "start": 1080,
+      "end": 1140,
+      "spansDays": false,
+      "category": "Performance/Speaker",
+      "url": "https://engage.northeastern.edu/rsvp_boot?id=388960"
     },
     {
       "id": "393014",
@@ -2748,7 +2731,7 @@
       "id": "393718",
       "name": "Stress Down Day",
       "club": "Counseling & Wellness Center",
-      "location": "TBD",
+      "location": "Commons West (arts and crafts/snacks) and CWC (for massages)!",
       "roomId": null,
       "date": "2026-12-07",
       "start": 720,
@@ -3850,6 +3833,19 @@
       "url": "https://engage.northeastern.edu/rsvp_boot?id=387059"
     },
     {
+      "id": "393796",
+      "name": "BLSA Tabling Event",
+      "club": "Black and Latinx Student Association (BLSA)",
+      "location": "Private location",
+      "roomId": null,
+      "date": "2026-12-10",
+      "start": 660,
+      "end": 780,
+      "spansDays": false,
+      "category": "Tabling Event",
+      "url": "https://engage.northeastern.edu/rsvp_boot?id=393796"
+    },
+    {
       "id": "393065",
       "name": "Red & Black Magazine Release Tabling",
       "club": "The Red & Black",
@@ -4110,6 +4106,19 @@
       "url": "https://engage.northeastern.edu/rsvp_boot?id=393515"
     },
     {
+      "id": "393795",
+      "name": "Karaoke Night!",
+      "club": "Black and Latinx Student Association (BLSA)",
+      "location": "Private location",
+      "roomId": null,
+      "date": "2026-12-10",
+      "start": 1110,
+      "end": 1260,
+      "spansDays": false,
+      "category": "General Event",
+      "url": "https://engage.northeastern.edu/rsvp_boot?id=393795"
+    },
+    {
       "id": "393548",
       "name": "Board Games Night",
       "club": "Alpha Phi Omega",
@@ -4121,6 +4130,19 @@
       "spansDays": false,
       "category": "Social",
       "url": "https://engage.northeastern.edu/rsvp_boot?id=393548"
+    },
+    {
+      "id": "393784",
+      "name": "Donut Stress: Fuel Up at Late Nite Brunch",
+      "club": "Disability Access Services",
+      "location": "Private location",
+      "roomId": null,
+      "date": "2026-12-10",
+      "start": 1140,
+      "end": 1260,
+      "spansDays": false,
+      "category": "General Event",
+      "url": "https://engage.northeastern.edu/rsvp_boot?id=393784"
     },
     {
       "id": "393424",
@@ -4305,6 +4327,19 @@
       "url": "https://engage.northeastern.edu/rsvp_boot?id=387349"
     },
     {
+      "id": "393786",
+      "name": "Donut Stress: Movement Break",
+      "club": "Disability Access Services",
+      "location": "Private location",
+      "roomId": null,
+      "date": "2026-12-11",
+      "start": 720,
+      "end": 840,
+      "spansDays": false,
+      "category": "General Event",
+      "url": "https://engage.northeastern.edu/rsvp_boot?id=393786"
+    },
+    {
       "id": "393214",
       "name": "Co-op Clothing Drive - Day 1",
       "club": "U-F1rst",
@@ -4435,6 +4470,19 @@
       "url": "https://engage.northeastern.edu/rsvp_boot?id=390505"
     },
     {
+      "id": "393747",
+      "name": "New Year's Eve at the Stop-N-Go",
+      "club": "Play On",
+      "location": "Private location",
+      "roomId": null,
+      "date": "2026-12-11",
+      "start": 1200,
+      "end": 1380,
+      "spansDays": false,
+      "category": "Performance/Speaker",
+      "url": "https://engage.northeastern.edu/rsvp_boot?id=393747"
+    },
+    {
       "id": "393032",
       "name": "Mass Historical Society Visit",
       "club": "Northeastern University History Association",
@@ -4500,6 +4548,19 @@
       "url": "https://engage.northeastern.edu/rsvp_boot?id=393560"
     },
     {
+      "id": "393749",
+      "name": "New Year's Eve at the Stop-N-Go",
+      "club": "Play On",
+      "location": "Private location",
+      "roomId": null,
+      "date": "2026-12-12",
+      "start": 840,
+      "end": 960,
+      "spansDays": false,
+      "category": "Performance/Speaker",
+      "url": "https://engage.northeastern.edu/rsvp_boot?id=393749"
+    },
+    {
       "id": "392098",
       "name": "Pitch, Please! Winter Showcase",
       "club": "Northeastern's All-Female Semi Professional A Cappella Group, Pitch, Please!",
@@ -4511,6 +4572,19 @@
       "spansDays": false,
       "category": "Performance/Speaker",
       "url": "https://engage.northeastern.edu/rsvp_boot?id=392098"
+    },
+    {
+      "id": "393750",
+      "name": "New Year's Eve at the Stop-N-Go",
+      "club": "Play On",
+      "location": "Private location",
+      "roomId": null,
+      "date": "2026-12-12",
+      "start": 1200,
+      "end": 1380,
+      "spansDays": false,
+      "category": "Performance/Speaker",
+      "url": "https://engage.northeastern.edu/rsvp_boot?id=393750"
     },
     {
       "id": "387844",
@@ -4552,6 +4626,19 @@
       "url": "https://engage.northeastern.edu/rsvp_boot?id=393583"
     },
     {
+      "id": "393787",
+      "name": "Donut Stress: Study Hall",
+      "club": "Disability Access Services",
+      "location": "Private location",
+      "roomId": null,
+      "date": "2026-12-13",
+      "start": 720,
+      "end": 1080,
+      "spansDays": false,
+      "category": "Academic",
+      "url": "https://engage.northeastern.edu/rsvp_boot?id=393787"
+    },
+    {
       "id": "393122",
       "name": "Elections",
       "club": "TAMID Group at Northeastern University",
@@ -4563,6 +4650,19 @@
       "spansDays": false,
       "category": "Meeting",
       "url": "https://engage.northeastern.edu/rsvp_boot?id=393122"
+    },
+    {
+      "id": "393757",
+      "name": "Womens Rugby Film",
+      "club": "Women's Club Rugby 15s",
+      "location": "Private location",
+      "roomId": null,
+      "date": "2026-12-13",
+      "start": 720,
+      "end": 900,
+      "spansDays": false,
+      "category": "Athletic/Sports",
+      "url": "https://engage.northeastern.edu/rsvp_boot?id=393757"
     },
     {
       "id": "390936",
@@ -4591,6 +4691,19 @@
       "url": "https://engage.northeastern.edu/rsvp_boot?id=393561"
     },
     {
+      "id": "393764",
+      "name": "End of Semester Social",
+      "club": "Finance Society",
+      "location": "Private location",
+      "roomId": null,
+      "date": "2026-12-13",
+      "start": 900,
+      "end": 1020,
+      "spansDays": false,
+      "category": "Social",
+      "url": "https://engage.northeastern.edu/rsvp_boot?id=393764"
+    },
+    {
       "id": "393342",
       "name": "Cookie Decorating Party",
       "club": "55th Street Residence Hall",
@@ -4615,6 +4728,19 @@
       "spansDays": false,
       "category": "Leadership",
       "url": "https://engage.northeastern.edu/rsvp_boot?id=385494"
+    },
+    {
+      "id": "393772",
+      "name": "New Year's Eve At the Stop-N-Go",
+      "club": "Play On",
+      "location": "Private location",
+      "roomId": null,
+      "date": "2026-12-13",
+      "start": 1320,
+      "end": 1380,
+      "spansDays": false,
+      "category": "Performance/Speaker",
+      "url": "https://engage.northeastern.edu/rsvp_boot?id=393772"
     },
     {
       "id": "393653",
@@ -5265,6 +5391,19 @@
       "spansDays": false,
       "category": "Community Service",
       "url": "https://engage.northeastern.edu/rsvp_boot?id=383437"
+    },
+    {
+      "id": "393731",
+      "name": "Inter-fellowship Worship - Spring Kickoff",
+      "club": "Agape Christian Fellowship",
+      "location": "Raytheon Amphitheater",
+      "roomId": null,
+      "date": "2027-01-16",
+      "start": 1140,
+      "end": 1320,
+      "spansDays": false,
+      "category": "Spiritual",
+      "url": "https://engage.northeastern.edu/rsvp_boot?id=393731"
     },
     {
       "id": "383438",
@@ -8024,11 +8163,11 @@
     }
   ],
   "stats": {
-    "events": 604,
-    "redacted": 565,
-    "noLocation": 1,
-    "unmatchedVenue": 23,
+    "events": 613,
+    "redacted": 571,
+    "noLocation": 0,
+    "unmatchedVenue": 25,
     "unparsedDates": 0,
-    "matched": 15
+    "matched": 17
   }
 }
