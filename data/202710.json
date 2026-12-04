@@ -3,7 +3,7 @@
     "code": "202710",
     "description": "Fall 2026 Semester"
   },
-  "generatedAt": "2026-12-03",
+  "generatedAt": "2026-12-04",
   "campuses": [
     {
       "code": "BOS",
@@ -62319,17 +62319,6 @@
     {
       "roomId": "SH-215",
       "kind": "class",
-      "days": 2,
-      "start": 780,
-      "end": 900,
-      "startDate": "2026-12-15",
-      "endDate": "2026-12-15",
-      "label": "POLS3307",
-      "detail": "Public Policy and Administration"
-    },
-    {
-      "roomId": "SH-215",
-      "kind": "class",
       "days": 8,
       "start": 780,
       "end": 900,
@@ -63668,17 +63657,6 @@
       "endDate": "2026-12-15",
       "label": "CHEM2161",
       "detail": "Concepts in Chemistry"
-    },
-    {
-      "roomId": "SH-325",
-      "kind": "class",
-      "days": 2,
-      "start": 630,
-      "end": 750,
-      "startDate": "2026-12-15",
-      "endDate": "2026-12-15",
-      "label": "PHIL1145",
-      "detail": "Technology and Human Values"
     },
     {
       "roomId": "SH-325",
@@ -68640,17 +68618,6 @@
       "endDate": "2026-12-15",
       "label": "BIOL5306",
       "detail": "Biological Clocks"
-    },
-    {
-      "roomId": "SL-035",
-      "kind": "class",
-      "days": 2,
-      "start": 930,
-      "end": 1050,
-      "startDate": "2026-12-15",
-      "endDate": "2026-12-15",
-      "label": "PHIL1145",
-      "detail": "Technology and Human Values"
     },
     {
       "roomId": "SL-035",
