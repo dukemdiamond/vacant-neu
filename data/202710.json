@@ -3,7 +3,7 @@
     "code": "202710",
     "description": "Fall 2026 Semester"
   },
-  "generatedAt": "2026-12-07",
+  "generatedAt": "2026-12-08",
   "campuses": [
     {
       "code": "BOS",
@@ -61241,6 +61241,17 @@
     {
       "roomId": "SH-105",
       "kind": "class",
+      "days": 1,
+      "start": 780,
+      "end": 900,
+      "startDate": "2026-12-14",
+      "endDate": "2026-12-14",
+      "label": "CHEM3431",
+      "detail": "Physical Chemistry"
+    },
+    {
+      "roomId": "SH-105",
+      "kind": "class",
       "days": 2,
       "start": 480,
       "end": 600,
@@ -75812,17 +75823,6 @@
       "endDate": "2026-12-14",
       "label": "ECON3420",
       "detail": "Urban Economic Issues"
-    },
-    {
-      "roomId": "WVH-110",
-      "kind": "class",
-      "days": 1,
-      "start": 780,
-      "end": 900,
-      "startDate": "2026-12-14",
-      "endDate": "2026-12-14",
-      "label": "CHEM3431",
-      "detail": "Physical Chemistry"
     },
     {
       "roomId": "WVH-110",
