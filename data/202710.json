@@ -3,7 +3,7 @@
     "code": "202710",
     "description": "Fall 2026 Semester"
   },
-  "generatedAt": "2026-12-08",
+  "generatedAt": "2026-12-10",
   "campuses": [
     {
       "code": "BOS",
@@ -9977,17 +9977,6 @@
       "endDate": "2026-12-14",
       "label": "NRSG4604",
       "detail": "Public Health Community Nursing"
-    },
-    {
-      "roomId": "CA-002",
-      "kind": "class",
-      "days": 8,
-      "start": 630,
-      "end": 750,
-      "startDate": "2026-12-17",
-      "endDate": "2026-12-17",
-      "label": "PHSC2302",
-      "detail": "Human Anatomy Lab"
     },
     {
       "roomId": "CA-003",
@@ -66165,28 +66154,6 @@
       "endDate": "2026-12-15",
       "label": "MGMT4310",
       "detail": "The Management Practices of Great Organizations"
-    },
-    {
-      "roomId": "SL-005",
-      "kind": "class",
-      "days": 2,
-      "start": 630,
-      "end": 750,
-      "startDate": "2026-12-15",
-      "endDate": "2026-12-15",
-      "label": "PHSC2302",
-      "detail": "Human Anatomy Lab"
-    },
-    {
-      "roomId": "SL-005",
-      "kind": "class",
-      "days": 2,
-      "start": 930,
-      "end": 1050,
-      "startDate": "2026-12-15",
-      "endDate": "2026-12-15",
-      "label": "PHSC2302",
-      "detail": "Human Anatomy Lab"
     },
     {
       "roomId": "SL-005",
