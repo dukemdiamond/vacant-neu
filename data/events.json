@@ -1,6 +1,6 @@
 {
   "source": "engage",
-  "generatedAt": "2026-12-14",
+  "generatedAt": "2026-12-15",
   "authenticated": false,
   "meetings": [],
   "events": [
@@ -18,97 +18,6 @@
       "url": "https://engage.northeastern.edu/rsvp_boot?id=393478"
     },
     {
-      "id": "393787",
-      "name": "Donut Stress: Study Hall",
-      "club": "Disability Access Services",
-      "location": "Private location",
-      "roomId": null,
-      "date": "2026-12-13",
-      "start": 720,
-      "end": 1080,
-      "spansDays": false,
-      "category": "Academic",
-      "url": "https://engage.northeastern.edu/rsvp_boot?id=393787"
-    },
-    {
-      "id": "393122",
-      "name": "Elections",
-      "club": "TAMID Group at Northeastern University",
-      "location": "Private location",
-      "roomId": null,
-      "date": "2026-12-13",
-      "start": 720,
-      "end": 1200,
-      "spansDays": false,
-      "category": "Meeting",
-      "url": "https://engage.northeastern.edu/rsvp_boot?id=393122"
-    },
-    {
-      "id": "393807",
-      "name": "Girls Inc Mentor Appreciation",
-      "club": "Girls Inc. of Boston and Lynn at Northeastern University",
-      "location": "Private location",
-      "roomId": null,
-      "date": "2026-12-13",
-      "start": 1020,
-      "end": 1230,
-      "spansDays": false,
-      "category": "Social",
-      "url": "https://engage.northeastern.edu/rsvp_boot?id=393807"
-    },
-    {
-      "id": "393342",
-      "name": "Cookie Decorating Party",
-      "club": "55th Street Residence Hall",
-      "location": "Private location",
-      "roomId": null,
-      "date": "2026-12-13",
-      "start": 1140,
-      "end": 1260,
-      "spansDays": false,
-      "category": "Social",
-      "url": "https://engage.northeastern.edu/rsvp_boot?id=393342"
-    },
-    {
-      "id": "385494",
-      "name": "Servants Team",
-      "club": "Agape Christian Fellowship",
-      "location": "Private location",
-      "roomId": null,
-      "date": "2026-12-13",
-      "start": 1140,
-      "end": 1260,
-      "spansDays": false,
-      "category": "Leadership",
-      "url": "https://engage.northeastern.edu/rsvp_boot?id=385494"
-    },
-    {
-      "id": "393653",
-      "name": "Don’t be stress-o, Drink espresso",
-      "club": "Student Government Association",
-      "location": "Private location",
-      "roomId": null,
-      "date": "2026-12-14",
-      "start": 540,
-      "end": 720,
-      "spansDays": false,
-      "category": "General Event",
-      "url": "https://engage.northeastern.edu/rsvp_boot?id=393653"
-    },
-    {
-      "id": "383413",
-      "name": "After School Volunteering (Peace Through Play)",
-      "club": "Peace through Play",
-      "location": "Private location",
-      "roomId": null,
-      "date": "2026-12-14",
-      "start": 960,
-      "end": 1080,
-      "spansDays": false,
-      "category": "Community Service",
-      "url": "https://engage.northeastern.edu/rsvp_boot?id=383413"
-    },
-    {
       "id": "393367",
       "name": "NU Stage Alice By Heart Tech Rehearsal",
       "club": "NU Stage Musical Theater Company",
@@ -120,19 +29,6 @@
       "spansDays": true,
       "category": "Performance/Speaker",
       "url": "https://engage.northeastern.edu/rsvp_boot?id=393367"
-    },
-    {
-      "id": "392499",
-      "name": "NUHOC - Build Committee Meeting",
-      "club": "Northeastern University Huskiers and Outing Club",
-      "location": "Private location",
-      "roomId": null,
-      "date": "2026-12-14",
-      "start": 1140,
-      "end": 1200,
-      "spansDays": false,
-      "category": "Meeting",
-      "url": "https://engage.northeastern.edu/rsvp_boot?id=392499"
     },
     {
       "id": "383414",
@@ -1565,6 +1461,19 @@
       "url": "https://engage.northeastern.edu/rsvp_boot?id=391141"
     },
     {
+      "id": "393552",
+      "name": "Bowling",
+      "club": "Orthodox Christian Fellowship",
+      "location": "Private location",
+      "roomId": null,
+      "date": "2027-02-11",
+      "start": 1110,
+      "end": 1170,
+      "spansDays": false,
+      "category": "Social",
+      "url": "https://engage.northeastern.edu/rsvp_boot?id=393552"
+    },
+    {
       "id": "393690",
       "name": "Fridays at HOPe",
       "club": "Best Buddies",
@@ -2215,6 +2124,19 @@
       "url": "https://engage.northeastern.edu/rsvp_boot?id=383472"
     },
     {
+      "id": "388655",
+      "name": "Honduras Global Public Health Brigade",
+      "club": "Global Public Health Brigades",
+      "location": "Private location",
+      "roomId": null,
+      "date": "2027-03-06",
+      "start": 0,
+      "end": 0,
+      "spansDays": true,
+      "category": "Community Service",
+      "url": "https://engage.northeastern.edu/rsvp_boot?id=388655"
+    },
+    {
       "id": "383473",
       "name": "After School Volunteering (Peace Through Play)",
       "club": "Peace through Play",
@@ -2577,6 +2499,19 @@
       "spansDays": false,
       "category": "Community Service",
       "url": "https://engage.northeastern.edu/rsvp_boot?id=383482"
+    },
+    {
+      "id": "394229",
+      "name": "Test Event - Do Not Use",
+      "club": "Campus Sports and Recreation  - Oakland Campus",
+      "location": "Private location",
+      "roomId": null,
+      "date": "2027-03-21",
+      "start": 780,
+      "end": 780,
+      "spansDays": false,
+      "category": "Tour",
+      "url": "https://engage.northeastern.edu/rsvp_boot?id=394229"
     },
     {
       "id": "383483",
@@ -3620,8 +3555,8 @@
     }
   ],
   "stats": {
-    "events": 278,
-    "redacted": 276,
+    "events": 273,
+    "redacted": 271,
     "noLocation": 0,
     "unmatchedVenue": 2,
     "unparsedDates": 0,
