@@ -31,19 +31,6 @@
       "url": "https://engage.northeastern.edu/rsvp_boot?id=393367"
     },
     {
-      "id": "394054",
-      "name": "Warming Up to Leadership!",
-      "club": "Center for Student Involvement NYC",
-      "location": "Private location",
-      "roomId": null,
-      "date": "2026-12-16",
-      "start": 600,
-      "end": 660,
-      "spansDays": false,
-      "category": "Tabling Event",
-      "url": "https://engage.northeastern.edu/rsvp_boot?id=394054"
-    },
-    {
       "id": "383415",
       "name": "After School Volunteering (Peace Through Play)",
       "club": "Peace through Play",
@@ -629,6 +616,19 @@
       "url": "https://engage.northeastern.edu/rsvp_boot?id=393731"
     },
     {
+      "id": "394165",
+      "name": "ASU Minis Meet and Greet #1",
+      "club": "Asian Student Union",
+      "location": "Private location",
+      "roomId": null,
+      "date": "2027-01-17",
+      "start": 870,
+      "end": 990,
+      "spansDays": false,
+      "category": "Cultural",
+      "url": "https://engage.northeastern.edu/rsvp_boot?id=394165"
+    },
+    {
       "id": "383438",
       "name": "After School Volunteering (Peace Through Play)",
       "club": "Peace through Play",
@@ -705,6 +705,19 @@
       "spansDays": false,
       "category": "Community Service",
       "url": "https://engage.northeastern.edu/rsvp_boot?id=383440"
+    },
+    {
+      "id": "393890",
+      "name": "EWB Annual Reception",
+      "club": "Engineers Without Borders",
+      "location": "Private location",
+      "roomId": null,
+      "date": "2027-01-20",
+      "start": 1020,
+      "end": 1260,
+      "spansDays": false,
+      "category": "Dinner/Gala",
+      "url": "https://engage.northeastern.edu/rsvp_boot?id=393890"
     },
     {
       "id": "392765",
@@ -900,6 +913,19 @@
       "spansDays": false,
       "category": "Meeting",
       "url": "https://engage.northeastern.edu/rsvp_boot?id=391136"
+    },
+    {
+      "id": "394166",
+      "name": "ASU Minis Meet and Greet #2",
+      "club": "Asian Student Union",
+      "location": "Private location",
+      "roomId": null,
+      "date": "2027-01-26",
+      "start": 1170,
+      "end": 1290,
+      "spansDays": false,
+      "category": "Cultural",
+      "url": "https://engage.northeastern.edu/rsvp_boot?id=394166"
     },
     {
       "id": "383445",
@@ -3464,8 +3490,8 @@
     }
   ],
   "stats": {
-    "events": 266,
-    "redacted": 264,
+    "events": 268,
+    "redacted": 266,
     "noLocation": 0,
     "unmatchedVenue": 2,
     "unparsedDates": 0,
