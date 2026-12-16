@@ -1,6 +1,6 @@
 {
   "source": "engage",
-  "generatedAt": "2026-12-15",
+  "generatedAt": "2026-12-16",
   "authenticated": false,
   "meetings": [],
   "events": [
@@ -29,84 +29,6 @@
       "spansDays": true,
       "category": "Performance/Speaker",
       "url": "https://engage.northeastern.edu/rsvp_boot?id=393367"
-    },
-    {
-      "id": "383414",
-      "name": "After School Volunteering (Peace Through Play)",
-      "club": "Peace through Play",
-      "location": "Private location",
-      "roomId": null,
-      "date": "2026-12-15",
-      "start": 960,
-      "end": 1080,
-      "spansDays": false,
-      "category": "Community Service",
-      "url": "https://engage.northeastern.edu/rsvp_boot?id=383414"
-    },
-    {
-      "id": "393823",
-      "name": "Have a CUP of Cheer",
-      "club": "Council for University Programs",
-      "location": "Private location",
-      "roomId": null,
-      "date": "2026-12-15",
-      "start": 960,
-      "end": 1380,
-      "spansDays": false,
-      "category": "Fundraiser",
-      "url": "https://engage.northeastern.edu/rsvp_boot?id=393823"
-    },
-    {
-      "id": "391024",
-      "name": "Mount Studios Meeting",
-      "club": "Mount Studios",
-      "location": "Private location",
-      "roomId": null,
-      "date": "2026-12-15",
-      "start": 1080,
-      "end": 1260,
-      "spansDays": false,
-      "category": "Meeting",
-      "url": "https://engage.northeastern.edu/rsvp_boot?id=391024"
-    },
-    {
-      "id": "391076",
-      "name": "Mount Studios Meeting",
-      "club": "Mount Studios",
-      "location": "Private location",
-      "roomId": null,
-      "date": "2026-12-15",
-      "start": 1080,
-      "end": 1260,
-      "spansDays": false,
-      "category": "Meeting",
-      "url": "https://engage.northeastern.edu/rsvp_boot?id=391076"
-    },
-    {
-      "id": "391128",
-      "name": "Mount Studios Meeting",
-      "club": "Mount Studios",
-      "location": "Private location",
-      "roomId": null,
-      "date": "2026-12-15",
-      "start": 1080,
-      "end": 1260,
-      "spansDays": false,
-      "category": "Meeting",
-      "url": "https://engage.northeastern.edu/rsvp_boot?id=391128"
-    },
-    {
-      "id": "390322",
-      "name": "Operations Sync for Disrupt",
-      "club": "Disrupt",
-      "location": "Private location",
-      "roomId": null,
-      "date": "2026-12-15",
-      "start": 1170,
-      "end": 1230,
-      "spansDays": false,
-      "category": "Meeting",
-      "url": "https://engage.northeastern.edu/rsvp_boot?id=390322"
     },
     {
       "id": "394054",
@@ -2501,19 +2423,6 @@
       "url": "https://engage.northeastern.edu/rsvp_boot?id=383482"
     },
     {
-      "id": "394229",
-      "name": "Test Event - Do Not Use",
-      "club": "Campus Sports and Recreation  - Oakland Campus",
-      "location": "Private location",
-      "roomId": null,
-      "date": "2027-03-21",
-      "start": 780,
-      "end": 780,
-      "spansDays": false,
-      "category": "Tour",
-      "url": "https://engage.northeastern.edu/rsvp_boot?id=394229"
-    },
-    {
       "id": "383483",
       "name": "After School Volunteering (Peace Through Play)",
       "club": "Peace through Play",
@@ -3555,8 +3464,8 @@
     }
   ],
   "stats": {
-    "events": 273,
-    "redacted": 271,
+    "events": 266,
+    "redacted": 264,
     "noLocation": 0,
     "unmatchedVenue": 2,
     "unparsedDates": 0,
