@@ -1,6 +1,6 @@
 {
   "source": "engage",
-  "generatedAt": "2026-12-16",
+  "generatedAt": "2026-12-17",
   "authenticated": false,
   "meetings": [],
   "events": [
@@ -16,32 +16,6 @@
       "spansDays": true,
       "category": "Leadership",
       "url": "https://engage.northeastern.edu/rsvp_boot?id=393478"
-    },
-    {
-      "id": "393367",
-      "name": "NU Stage Alice By Heart Tech Rehearsal",
-      "club": "NU Stage Musical Theater Company",
-      "location": "Private location",
-      "roomId": null,
-      "date": "2026-12-14",
-      "start": 1140,
-      "end": 1380,
-      "spansDays": true,
-      "category": "Performance/Speaker",
-      "url": "https://engage.northeastern.edu/rsvp_boot?id=393367"
-    },
-    {
-      "id": "383415",
-      "name": "After School Volunteering (Peace Through Play)",
-      "club": "Peace through Play",
-      "location": "Private location",
-      "roomId": null,
-      "date": "2026-12-16",
-      "start": 960,
-      "end": 1080,
-      "spansDays": false,
-      "category": "Community Service",
-      "url": "https://engage.northeastern.edu/rsvp_boot?id=383415"
     },
     {
       "id": "383416",
@@ -614,19 +588,6 @@
       "spansDays": false,
       "category": "Spiritual",
       "url": "https://engage.northeastern.edu/rsvp_boot?id=393731"
-    },
-    {
-      "id": "394165",
-      "name": "ASU Minis Meet and Greet #1",
-      "club": "Asian Student Union",
-      "location": "Private location",
-      "roomId": null,
-      "date": "2027-01-17",
-      "start": 870,
-      "end": 990,
-      "spansDays": false,
-      "category": "Cultural",
-      "url": "https://engage.northeastern.edu/rsvp_boot?id=394165"
     },
     {
       "id": "383438",
@@ -2696,6 +2657,19 @@
       "url": "https://engage.northeastern.edu/rsvp_boot?id=391154"
     },
     {
+      "id": "394087",
+      "name": "NSBE National Annual Conference",
+      "club": "Black Engineering Student Society",
+      "location": "Private location",
+      "roomId": null,
+      "date": "2027-03-31",
+      "start": 420,
+      "end": 1080,
+      "spansDays": true,
+      "category": "Career Workshop",
+      "url": "https://engage.northeastern.edu/rsvp_boot?id=394087"
+    },
+    {
       "id": "383490",
       "name": "After School Volunteering (Peace Through Play)",
       "club": "Peace through Play",
@@ -3490,8 +3464,8 @@
     }
   ],
   "stats": {
-    "events": 268,
-    "redacted": 266,
+    "events": 266,
+    "redacted": 264,
     "noLocation": 0,
     "unmatchedVenue": 2,
     "unparsedDates": 0,
