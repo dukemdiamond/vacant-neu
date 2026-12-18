@@ -1,6 +1,6 @@
 {
   "source": "engage",
-  "generatedAt": "2026-12-17",
+  "generatedAt": "2026-12-18",
   "authenticated": false,
   "meetings": [],
   "events": [
@@ -16,58 +16,6 @@
       "spansDays": true,
       "category": "Leadership",
       "url": "https://engage.northeastern.edu/rsvp_boot?id=393478"
-    },
-    {
-      "id": "383416",
-      "name": "After School Volunteering (Peace Through Play)",
-      "club": "Peace through Play",
-      "location": "Private location",
-      "roomId": null,
-      "date": "2026-12-17",
-      "start": 960,
-      "end": 1080,
-      "spansDays": false,
-      "category": "Community Service",
-      "url": "https://engage.northeastern.edu/rsvp_boot?id=383416"
-    },
-    {
-      "id": "391025",
-      "name": "Mount Studios Meeting",
-      "club": "Mount Studios",
-      "location": "Private location",
-      "roomId": null,
-      "date": "2026-12-17",
-      "start": 1080,
-      "end": 1260,
-      "spansDays": false,
-      "category": "Meeting",
-      "url": "https://engage.northeastern.edu/rsvp_boot?id=391025"
-    },
-    {
-      "id": "391077",
-      "name": "Mount Studios Meeting",
-      "club": "Mount Studios",
-      "location": "Private location",
-      "roomId": null,
-      "date": "2026-12-17",
-      "start": 1080,
-      "end": 1260,
-      "spansDays": false,
-      "category": "Meeting",
-      "url": "https://engage.northeastern.edu/rsvp_boot?id=391077"
-    },
-    {
-      "id": "391129",
-      "name": "Mount Studios Meeting",
-      "club": "Mount Studios",
-      "location": "Private location",
-      "roomId": null,
-      "date": "2026-12-17",
-      "start": 1080,
-      "end": 1260,
-      "spansDays": false,
-      "category": "Meeting",
-      "url": "https://engage.northeastern.edu/rsvp_boot?id=391129"
     },
     {
       "id": "393369",
@@ -185,6 +133,19 @@
       "spansDays": false,
       "category": "Community Service",
       "url": "https://engage.northeastern.edu/rsvp_boot?id=383422"
+    },
+    {
+      "id": "394299",
+      "name": "Higher Calling Conference",
+      "club": "Korea Campus Crusade for Christ",
+      "location": "Private location",
+      "roomId": null,
+      "date": "2026-12-28",
+      "start": 780,
+      "end": 780,
+      "spansDays": true,
+      "category": "Leadership",
+      "url": "https://engage.northeastern.edu/rsvp_boot?id=394299"
     },
     {
       "id": "383423",
@@ -577,6 +538,19 @@
       "url": "https://engage.northeastern.edu/rsvp_boot?id=383437"
     },
     {
+      "id": "393706",
+      "name": "Risk it All Dance Class with Kani \"NIKEE\" Kee & Rosa DeJoy",
+      "club": "The Throne",
+      "location": "Carson Basement Studio",
+      "roomId": null,
+      "date": "2027-01-15",
+      "start": 1170,
+      "end": 1320,
+      "spansDays": false,
+      "category": "General Event",
+      "url": "https://engage.northeastern.edu/rsvp_boot?id=393706"
+    },
+    {
       "id": "393731",
       "name": "Inter-fellowship Worship - Spring Kickoff",
       "club": "Agape Christian Fellowship",
@@ -822,6 +796,19 @@
       "spansDays": false,
       "category": "Community Service",
       "url": "https://engage.northeastern.edu/rsvp_boot?id=383443"
+    },
+    {
+      "id": "392903",
+      "name": "Irish Dance Workshop",
+      "club": "Irish Dance Club of Northeastern University",
+      "location": "Curry Ballroom",
+      "roomId": null,
+      "date": "2027-01-25",
+      "start": 1080,
+      "end": 1260,
+      "spansDays": false,
+      "category": "Performance/Speaker",
+      "url": "https://engage.northeastern.edu/rsvp_boot?id=392903"
     },
     {
       "id": "383444",
@@ -3450,6 +3437,19 @@
       "url": "https://engage.northeastern.edu/rsvp_boot?id=392781"
     },
     {
+      "id": "394285",
+      "name": "Law School Orientation",
+      "club": "Northeastern University School of Law",
+      "location": "-",
+      "roomId": null,
+      "date": "2027-08-23",
+      "start": 60,
+      "end": 120,
+      "spansDays": true,
+      "category": "Orientation",
+      "url": "https://engage.northeastern.edu/rsvp_boot?id=394285"
+    },
+    {
       "id": "393390",
       "name": "LinkedIn Ready: Headshots, Coffee, and Career Resources",
       "club": "Housing and Residential Life",
@@ -3465,9 +3465,9 @@
   ],
   "stats": {
     "events": 266,
-    "redacted": 264,
+    "redacted": 261,
     "noLocation": 0,
-    "unmatchedVenue": 2,
+    "unmatchedVenue": 5,
     "unparsedDates": 0,
     "matched": 0
   }
