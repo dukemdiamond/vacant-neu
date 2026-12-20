@@ -1,6 +1,6 @@
 {
   "source": "engage",
-  "generatedAt": "2026-12-19",
+  "generatedAt": "2026-12-20",
   "authenticated": false,
   "meetings": [],
   "events": [
@@ -16,32 +16,6 @@
       "spansDays": true,
       "category": "Leadership",
       "url": "https://engage.northeastern.edu/rsvp_boot?id=393478"
-    },
-    {
-      "id": "393369",
-      "name": "NU Stage Presents: Alice By Heart",
-      "club": "NU Stage Musical Theater Company",
-      "location": "Private location",
-      "roomId": null,
-      "date": "2026-12-17",
-      "start": 1140,
-      "end": 1380,
-      "spansDays": true,
-      "category": "Performance/Speaker",
-      "url": "https://engage.northeastern.edu/rsvp_boot?id=393369"
-    },
-    {
-      "id": "392602",
-      "name": "AGSA African Hero Awards Night",
-      "club": "African Graduate Students Association",
-      "location": "Private location",
-      "roomId": null,
-      "date": "2026-12-19",
-      "start": 960,
-      "end": 1200,
-      "spansDays": false,
-      "category": "Cultural",
-      "url": "https://engage.northeastern.edu/rsvp_boot?id=392602"
     },
     {
       "id": "382900",
@@ -3451,8 +3425,8 @@
     }
   ],
   "stats": {
-    "events": 265,
-    "redacted": 260,
+    "events": 263,
+    "redacted": 258,
     "noLocation": 0,
     "unmatchedVenue": 5,
     "unparsedDates": 0,
