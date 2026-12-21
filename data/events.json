@@ -1,6 +1,6 @@
 {
   "source": "engage",
-  "generatedAt": "2026-12-20",
+  "generatedAt": "2026-12-21",
   "authenticated": false,
   "meetings": [],
   "events": [
@@ -16,19 +16,6 @@
       "spansDays": true,
       "category": "Leadership",
       "url": "https://engage.northeastern.edu/rsvp_boot?id=393478"
-    },
-    {
-      "id": "382900",
-      "name": "Yalda 2026",
-      "club": "Iranian Student Association of Northeastern University",
-      "location": "Private location",
-      "roomId": null,
-      "date": "2026-12-20",
-      "start": 1170,
-      "end": 1350,
-      "spansDays": false,
-      "category": "Cultural",
-      "url": "https://engage.northeastern.edu/rsvp_boot?id=382900"
     },
     {
       "id": "383418",
@@ -3425,8 +3412,8 @@
     }
   ],
   "stats": {
-    "events": 263,
-    "redacted": 258,
+    "events": 262,
+    "redacted": 257,
     "noLocation": 0,
     "unmatchedVenue": 5,
     "unparsedDates": 0,
