@@ -1,6 +1,6 @@
 {
   "source": "engage",
-  "generatedAt": "2026-12-21",
+  "generatedAt": "2026-12-22",
   "authenticated": false,
   "meetings": [],
   "events": [
@@ -16,19 +16,6 @@
       "spansDays": true,
       "category": "Leadership",
       "url": "https://engage.northeastern.edu/rsvp_boot?id=393478"
-    },
-    {
-      "id": "383418",
-      "name": "After School Volunteering (Peace Through Play)",
-      "club": "Peace through Play",
-      "location": "Private location",
-      "roomId": null,
-      "date": "2026-12-21",
-      "start": 960,
-      "end": 1080,
-      "spansDays": false,
-      "category": "Community Service",
-      "url": "https://engage.northeastern.edu/rsvp_boot?id=383418"
     },
     {
       "id": "383419",
@@ -913,6 +900,19 @@
       "spansDays": false,
       "category": "Meeting",
       "url": "https://engage.northeastern.edu/rsvp_boot?id=391137"
+    },
+    {
+      "id": "392820",
+      "name": "NASO Social: Celebrity Wannabe",
+      "club": "Northeastern African Student Organization",
+      "location": "Private location",
+      "roomId": null,
+      "date": "2027-01-28",
+      "start": 1140,
+      "end": 1260,
+      "spansDays": false,
+      "category": "Cultural",
+      "url": "https://engage.northeastern.edu/rsvp_boot?id=392820"
     },
     {
       "id": "393688",
