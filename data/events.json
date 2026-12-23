@@ -1,6 +1,6 @@
 {
   "source": "engage",
-  "generatedAt": "2026-12-22",
+  "generatedAt": "2026-12-23",
   "authenticated": false,
   "meetings": [],
   "events": [
@@ -16,19 +16,6 @@
       "spansDays": true,
       "category": "Leadership",
       "url": "https://engage.northeastern.edu/rsvp_boot?id=393478"
-    },
-    {
-      "id": "383419",
-      "name": "After School Volunteering (Peace Through Play)",
-      "club": "Peace through Play",
-      "location": "Private location",
-      "roomId": null,
-      "date": "2026-12-22",
-      "start": 960,
-      "end": 1080,
-      "spansDays": false,
-      "category": "Community Service",
-      "url": "https://engage.northeastern.edu/rsvp_boot?id=383419"
     },
     {
       "id": "383420",
@@ -159,6 +146,19 @@
       "spansDays": false,
       "category": "Community Service",
       "url": "https://engage.northeastern.edu/rsvp_boot?id=383428"
+    },
+    {
+      "id": "394415",
+      "name": "Registration Opens at 8:00PM for Indoor Rock Climbing Excursion on 1/04/27",
+      "club": "Campus Sports and Recreation  - Oakland Campus",
+      "location": "Online Event",
+      "roomId": null,
+      "date": "2027-01-04",
+      "start": 1200,
+      "end": 1380,
+      "spansDays": false,
+      "category": "Athletic/Sports",
+      "url": "https://engage.northeastern.edu/rsvp_boot?id=394415"
     },
     {
       "id": "383429",
@@ -616,6 +616,19 @@
       "url": "https://engage.northeastern.edu/rsvp_boot?id=393275"
     },
     {
+      "id": "394704",
+      "name": "Registration Opens at 8:00 pm for Indoor Skydiving Excursion on 2/20/27",
+      "club": "Campus Sports and Recreation  - Oakland Campus",
+      "location": "Online Event",
+      "roomId": null,
+      "date": "2027-01-20",
+      "start": 1200,
+      "end": 1435,
+      "spansDays": false,
+      "category": "Athletic/Sports",
+      "url": "https://engage.northeastern.edu/rsvp_boot?id=394704"
+    },
+    {
       "id": "383441",
       "name": "After School Volunteering (Peace Through Play)",
       "club": "Peace through Play",
@@ -692,6 +705,19 @@
       "spansDays": false,
       "category": "Community Service",
       "url": "https://engage.northeastern.edu/rsvp_boot?id=383442"
+    },
+    {
+      "id": "394412",
+      "name": "Off-Campus Excursion: Indoor Rock Climbing $20 Fee*",
+      "club": "Campus Sports and Recreation  - Oakland Campus",
+      "location": "Private location",
+      "roomId": null,
+      "date": "2027-01-22",
+      "start": 990,
+      "end": 1290,
+      "spansDays": false,
+      "category": "Athletic/Sports",
+      "url": "https://engage.northeastern.edu/rsvp_boot?id=394412"
     },
     {
       "id": "392915",
@@ -1565,6 +1591,19 @@
       "url": "https://engage.northeastern.edu/rsvp_boot?id=393527"
     },
     {
+      "id": "394636",
+      "name": "Off-Campus Excursion: Indoor Skydiving $30 Fee*",
+      "club": "Campus Sports and Recreation  - Oakland Campus",
+      "location": "Private location",
+      "roomId": null,
+      "date": "2027-02-20",
+      "start": 450,
+      "end": 840,
+      "spansDays": false,
+      "category": "Tour",
+      "url": "https://engage.northeastern.edu/rsvp_boot?id=394636"
+    },
+    {
       "id": "393850",
       "name": "EWB Boston Student Conference 3rd Annual Event",
       "club": "Engineers Without Borders",
@@ -1981,6 +2020,19 @@
       "url": "https://engage.northeastern.edu/rsvp_boot?id=388655"
     },
     {
+      "id": "394769",
+      "name": "Registration Opens at 8:00 pm for Horseback Riding Excursion on 3/20/27",
+      "club": "Campus Sports and Recreation  - Oakland Campus",
+      "location": "Private location",
+      "roomId": null,
+      "date": "2027-03-07",
+      "start": 1200,
+      "end": 1435,
+      "spansDays": false,
+      "category": "Tour",
+      "url": "https://engage.northeastern.edu/rsvp_boot?id=394769"
+    },
+    {
       "id": "383473",
       "name": "After School Volunteering (Peace Through Play)",
       "club": "Peace through Play",
@@ -2343,6 +2395,19 @@
       "spansDays": false,
       "category": "Community Service",
       "url": "https://engage.northeastern.edu/rsvp_boot?id=383482"
+    },
+    {
+      "id": "394743",
+      "name": "Off-Campus Excursion: Horseback Riding $30 Fee**",
+      "club": "Campus Sports and Recreation  - Oakland Campus",
+      "location": "Private location",
+      "roomId": null,
+      "date": "2027-03-20",
+      "start": 465,
+      "end": 945,
+      "spansDays": false,
+      "category": "Tour",
+      "url": "https://engage.northeastern.edu/rsvp_boot?id=394743"
     },
     {
       "id": "383483",
@@ -2722,6 +2787,19 @@
       "url": "https://engage.northeastern.edu/rsvp_boot?id=383492"
     },
     {
+      "id": "394814",
+      "name": "Registration Opens 8:00PM PST Six Flags Amusement Park Excursion on 4/04/27 $30 fee**",
+      "club": "Campus Sports and Recreation  - Oakland Campus",
+      "location": "Private location",
+      "roomId": null,
+      "date": "2027-04-04",
+      "start": 1200,
+      "end": 1435,
+      "spansDays": false,
+      "category": "Tour",
+      "url": "https://engage.northeastern.edu/rsvp_boot?id=394814"
+    },
+    {
       "id": "383493",
       "name": "After School Volunteering (Peace Through Play)",
       "club": "Peace through Play",
@@ -3086,6 +3164,19 @@
       "url": "https://engage.northeastern.edu/rsvp_boot?id=383502"
     },
     {
+      "id": "394777",
+      "name": "Off-Campus Excursion: Six Flags Amusement Park on 4/17/27 $30 fee**",
+      "club": "Campus Sports and Recreation  - Oakland Campus",
+      "location": "Private location",
+      "roomId": null,
+      "date": "2027-04-17",
+      "start": 660,
+      "end": 1080,
+      "spansDays": false,
+      "category": "Tour",
+      "url": "https://engage.northeastern.edu/rsvp_boot?id=394777"
+    },
+    {
       "id": "391056",
       "name": "Mount Studios Meeting",
       "club": "Mount Studios",
@@ -3412,9 +3503,9 @@
     }
   ],
   "stats": {
-    "events": 262,
-    "redacted": 257,
-    "noLocation": 0,
+    "events": 269,
+    "redacted": 262,
+    "noLocation": 2,
     "unmatchedVenue": 5,
     "unparsedDates": 0,
     "matched": 0
