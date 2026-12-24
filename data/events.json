@@ -1,6 +1,6 @@
 {
   "source": "engage",
-  "generatedAt": "2026-12-23",
+  "generatedAt": "2026-12-24",
   "authenticated": false,
   "meetings": [],
   "events": [
@@ -16,19 +16,6 @@
       "spansDays": true,
       "category": "Leadership",
       "url": "https://engage.northeastern.edu/rsvp_boot?id=393478"
-    },
-    {
-      "id": "383420",
-      "name": "After School Volunteering (Peace Through Play)",
-      "club": "Peace through Play",
-      "location": "Private location",
-      "roomId": null,
-      "date": "2026-12-23",
-      "start": 960,
-      "end": 1080,
-      "spansDays": false,
-      "category": "Community Service",
-      "url": "https://engage.northeastern.edu/rsvp_boot?id=383420"
     },
     {
       "id": "383421",
@@ -720,6 +707,19 @@
       "url": "https://engage.northeastern.edu/rsvp_boot?id=394412"
     },
     {
+      "id": "395572",
+      "name": "NU Barkada Friday Traditional Dance Rehearsal",
+      "club": "Barkada",
+      "location": "Private location",
+      "roomId": null,
+      "date": "2027-01-22",
+      "start": 1020,
+      "end": 1140,
+      "spansDays": false,
+      "category": "Cultural",
+      "url": "https://engage.northeastern.edu/rsvp_boot?id=395572"
+    },
+    {
       "id": "392915",
       "name": "Women's Club Volleyball vs. UoP",
       "club": "Campus Sports and Recreation  - Oakland Campus",
@@ -967,6 +967,19 @@
       "url": "https://engage.northeastern.edu/rsvp_boot?id=383447"
     },
     {
+      "id": "395573",
+      "name": "NU Barkada Friday Traditional Dance Rehearsal",
+      "club": "Barkada",
+      "location": "Private location",
+      "roomId": null,
+      "date": "2027-01-29",
+      "start": 1020,
+      "end": 1140,
+      "spansDays": false,
+      "category": "Cultural",
+      "url": "https://engage.northeastern.edu/rsvp_boot?id=395573"
+    },
+    {
       "id": "392077",
       "name": "Men's Club Volleyball vs. UC Berkeley B team",
       "club": "Campus Sports and Recreation  - Oakland Campus",
@@ -1160,6 +1173,19 @@
       "spansDays": false,
       "category": "Community Service",
       "url": "https://engage.northeastern.edu/rsvp_boot?id=383452"
+    },
+    {
+      "id": "395574",
+      "name": "NU Barkada Friday Traditional Dance Rehearsal",
+      "club": "Barkada",
+      "location": "Private location",
+      "roomId": null,
+      "date": "2027-02-05",
+      "start": 1020,
+      "end": 1140,
+      "spansDays": false,
+      "category": "Cultural",
+      "url": "https://engage.northeastern.edu/rsvp_boot?id=395574"
     },
     {
       "id": "392071",
@@ -1370,6 +1396,19 @@
       "url": "https://engage.northeastern.edu/rsvp_boot?id=383457"
     },
     {
+      "id": "395575",
+      "name": "NU Barkada Friday Traditional Dance Rehearsal",
+      "club": "Barkada",
+      "location": "Private location",
+      "roomId": null,
+      "date": "2027-02-12",
+      "start": 1020,
+      "end": 1140,
+      "spansDays": false,
+      "category": "Cultural",
+      "url": "https://engage.northeastern.edu/rsvp_boot?id=395575"
+    },
+    {
       "id": "392075",
       "name": "Men's Club volleyball vs. Santa Rosa Jr. College",
       "club": "Campus Sports and Recreation  - Oakland Campus",
@@ -1576,6 +1615,19 @@
       "spansDays": false,
       "category": "Community Service",
       "url": "https://engage.northeastern.edu/rsvp_boot?id=383462"
+    },
+    {
+      "id": "395576",
+      "name": "NU Barkada Friday Traditional Dance Rehearsal",
+      "club": "Barkada",
+      "location": "Private location",
+      "roomId": null,
+      "date": "2027-02-19",
+      "start": 1020,
+      "end": 1140,
+      "spansDays": false,
+      "category": "Cultural",
+      "url": "https://engage.northeastern.edu/rsvp_boot?id=395576"
     },
     {
       "id": "393527",
@@ -1799,6 +1851,19 @@
       "url": "https://engage.northeastern.edu/rsvp_boot?id=383467"
     },
     {
+      "id": "395577",
+      "name": "NU Barkada Friday Traditional Dance Rehearsal",
+      "club": "Barkada",
+      "location": "Private location",
+      "roomId": null,
+      "date": "2027-02-26",
+      "start": 1020,
+      "end": 1140,
+      "spansDays": false,
+      "category": "Cultural",
+      "url": "https://engage.northeastern.edu/rsvp_boot?id=395577"
+    },
+    {
       "id": "392073",
       "name": "Women's Club Volleyball vs. UC Santa Cruz",
       "club": "Campus Sports and Recreation  - Oakland Campus",
@@ -2005,6 +2070,19 @@
       "spansDays": false,
       "category": "Community Service",
       "url": "https://engage.northeastern.edu/rsvp_boot?id=383472"
+    },
+    {
+      "id": "395578",
+      "name": "NU Barkada Friday Traditional Dance Rehearsal",
+      "club": "Barkada",
+      "location": "Private location",
+      "roomId": null,
+      "date": "2027-03-05",
+      "start": 1020,
+      "end": 1140,
+      "spansDays": false,
+      "category": "Cultural",
+      "url": "https://engage.northeastern.edu/rsvp_boot?id=395578"
     },
     {
       "id": "388655",
@@ -2215,6 +2293,19 @@
       "url": "https://engage.northeastern.edu/rsvp_boot?id=383477"
     },
     {
+      "id": "395579",
+      "name": "NU Barkada Friday Traditional Dance Rehearsal",
+      "club": "Barkada",
+      "location": "Private location",
+      "roomId": null,
+      "date": "2027-03-12",
+      "start": 1020,
+      "end": 1140,
+      "spansDays": false,
+      "category": "Cultural",
+      "url": "https://engage.northeastern.edu/rsvp_boot?id=395579"
+    },
+    {
       "id": "383478",
       "name": "After School Volunteering (Peace Through Play)",
       "club": "Peace through Play",
@@ -2395,6 +2486,19 @@
       "spansDays": false,
       "category": "Community Service",
       "url": "https://engage.northeastern.edu/rsvp_boot?id=383482"
+    },
+    {
+      "id": "395580",
+      "name": "NU Barkada Friday Traditional Dance Rehearsal",
+      "club": "Barkada",
+      "location": "Private location",
+      "roomId": null,
+      "date": "2027-03-19",
+      "start": 1020,
+      "end": 1140,
+      "spansDays": false,
+      "category": "Cultural",
+      "url": "https://engage.northeastern.edu/rsvp_boot?id=395580"
     },
     {
       "id": "394743",
@@ -2592,6 +2696,19 @@
       "url": "https://engage.northeastern.edu/rsvp_boot?id=383487"
     },
     {
+      "id": "395581",
+      "name": "NU Barkada Friday Traditional Dance Rehearsal",
+      "club": "Barkada",
+      "location": "Private location",
+      "roomId": null,
+      "date": "2027-03-26",
+      "start": 1020,
+      "end": 1140,
+      "spansDays": false,
+      "category": "Cultural",
+      "url": "https://engage.northeastern.edu/rsvp_boot?id=395581"
+    },
+    {
       "id": "383488",
       "name": "After School Volunteering (Peace Through Play)",
       "club": "Peace through Play",
@@ -2785,6 +2902,19 @@
       "spansDays": false,
       "category": "Community Service",
       "url": "https://engage.northeastern.edu/rsvp_boot?id=383492"
+    },
+    {
+      "id": "395582",
+      "name": "NU Barkada Friday Traditional Dance Rehearsal",
+      "club": "Barkada",
+      "location": "Private location",
+      "roomId": null,
+      "date": "2027-04-02",
+      "start": 1020,
+      "end": 1140,
+      "spansDays": false,
+      "category": "Cultural",
+      "url": "https://engage.northeastern.edu/rsvp_boot?id=395582"
     },
     {
       "id": "394814",
@@ -3503,8 +3633,8 @@
     }
   ],
   "stats": {
-    "events": 269,
-    "redacted": 262,
+    "events": 279,
+    "redacted": 272,
     "noLocation": 2,
     "unmatchedVenue": 5,
     "unparsedDates": 0,
