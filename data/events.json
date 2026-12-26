@@ -1,6 +1,6 @@
 {
   "source": "engage",
-  "generatedAt": "2026-12-25",
+  "generatedAt": "2026-12-26",
   "authenticated": false,
   "meetings": [],
   "events": [
@@ -16,19 +16,6 @@
       "spansDays": true,
       "category": "Leadership",
       "url": "https://engage.northeastern.edu/rsvp_boot?id=393478"
-    },
-    {
-      "id": "383422",
-      "name": "After School Volunteering (Peace Through Play)",
-      "club": "Peace through Play",
-      "location": "Private location",
-      "roomId": null,
-      "date": "2026-12-25",
-      "start": 960,
-      "end": 1080,
-      "spansDays": false,
-      "category": "Community Service",
-      "url": "https://engage.northeastern.edu/rsvp_boot?id=383422"
     },
     {
       "id": "394299",
@@ -343,6 +330,19 @@
       "url": "https://engage.northeastern.edu/rsvp_boot?id=383435"
     },
     {
+      "id": "396445",
+      "name": "Spring 2026 Musical Auditions",
+      "club": "Drama Club",
+      "location": "Private location",
+      "roomId": null,
+      "date": "2027-01-13",
+      "start": 1110,
+      "end": 1230,
+      "spansDays": false,
+      "category": "Social",
+      "url": "https://engage.northeastern.edu/rsvp_boot?id=396445"
+    },
+    {
       "id": "392764",
       "name": "Drama Club General Meeting",
       "club": "Drama Club",
@@ -421,6 +421,19 @@
       "url": "https://engage.northeastern.edu/rsvp_boot?id=391133"
     },
     {
+      "id": "396446",
+      "name": "Spring 2026 Musical Auditions",
+      "club": "Drama Club",
+      "location": "Private location",
+      "roomId": null,
+      "date": "2027-01-14",
+      "start": 1110,
+      "end": 1230,
+      "spansDays": false,
+      "category": "Social",
+      "url": "https://engage.northeastern.edu/rsvp_boot?id=396446"
+    },
+    {
       "id": "393686",
       "name": "Fridays at HOPe",
       "club": "Best Buddies",
@@ -445,6 +458,19 @@
       "spansDays": false,
       "category": "Community Service",
       "url": "https://engage.northeastern.edu/rsvp_boot?id=383437"
+    },
+    {
+      "id": "396447",
+      "name": "Spring 2026 Musical Auditions",
+      "club": "Drama Club",
+      "location": "Private location",
+      "roomId": null,
+      "date": "2027-01-15",
+      "start": 1110,
+      "end": 1230,
+      "spansDays": false,
+      "category": "Social",
+      "url": "https://engage.northeastern.edu/rsvp_boot?id=396447"
     },
     {
       "id": "393706",
@@ -484,6 +510,19 @@
       "spansDays": false,
       "category": "Community Service",
       "url": "https://engage.northeastern.edu/rsvp_boot?id=383438"
+    },
+    {
+      "id": "396448",
+      "name": "Spring 2026 Musical Auditions",
+      "club": "Drama Club",
+      "location": "Private location",
+      "roomId": null,
+      "date": "2027-01-18",
+      "start": 1110,
+      "end": 1230,
+      "spansDays": false,
+      "category": "Social",
+      "url": "https://engage.northeastern.edu/rsvp_boot?id=396448"
     },
     {
       "id": "383439",
@@ -3620,8 +3659,8 @@
     }
   ],
   "stats": {
-    "events": 278,
-    "redacted": 271,
+    "events": 281,
+    "redacted": 274,
     "noLocation": 2,
     "unmatchedVenue": 5,
     "unparsedDates": 0,
