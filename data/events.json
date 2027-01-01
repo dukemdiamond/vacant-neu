@@ -1,6 +1,6 @@
 {
   "source": "engage",
-  "generatedAt": "2026-12-31",
+  "generatedAt": "2027-01-01",
   "authenticated": false,
   "meetings": [],
   "events": [
@@ -16,32 +16,6 @@
       "spansDays": true,
       "category": "Leadership",
       "url": "https://engage.northeastern.edu/rsvp_boot?id=393478"
-    },
-    {
-      "id": "394299",
-      "name": "Higher Calling Conference",
-      "club": "Korea Campus Crusade for Christ",
-      "location": "Private location",
-      "roomId": null,
-      "date": "2026-12-28",
-      "start": 780,
-      "end": 780,
-      "spansDays": true,
-      "category": "Leadership",
-      "url": "https://engage.northeastern.edu/rsvp_boot?id=394299"
-    },
-    {
-      "id": "383426",
-      "name": "After School Volunteering (Peace Through Play)",
-      "club": "Peace through Play",
-      "location": "Private location",
-      "roomId": null,
-      "date": "2026-12-31",
-      "start": 960,
-      "end": 1080,
-      "spansDays": false,
-      "category": "Community Service",
-      "url": "https://engage.northeastern.edu/rsvp_boot?id=383426"
     },
     {
       "id": "383427",
@@ -3620,8 +3594,8 @@
     }
   ],
   "stats": {
-    "events": 278,
-    "redacted": 271,
+    "events": 276,
+    "redacted": 269,
     "noLocation": 2,
     "unmatchedVenue": 5,
     "unparsedDates": 0,
