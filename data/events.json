@@ -1,6 +1,6 @@
 {
   "source": "engage",
-  "generatedAt": "2027-01-01",
+  "generatedAt": "2027-01-02",
   "authenticated": false,
   "meetings": [],
   "events": [
@@ -16,19 +16,6 @@
       "spansDays": true,
       "category": "Leadership",
       "url": "https://engage.northeastern.edu/rsvp_boot?id=393478"
-    },
-    {
-      "id": "383427",
-      "name": "After School Volunteering (Peace Through Play)",
-      "club": "Peace through Play",
-      "location": "Private location",
-      "roomId": null,
-      "date": "2027-01-01",
-      "start": 960,
-      "end": 1080,
-      "spansDays": false,
-      "category": "Community Service",
-      "url": "https://engage.northeastern.edu/rsvp_boot?id=383427"
     },
     {
       "id": "383428",
@@ -3594,8 +3581,8 @@
     }
   ],
   "stats": {
-    "events": 276,
-    "redacted": 269,
+    "events": 275,
+    "redacted": 268,
     "noLocation": 2,
     "unmatchedVenue": 5,
     "unparsedDates": 0,
